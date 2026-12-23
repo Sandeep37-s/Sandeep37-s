@@ -1,159 +1,140 @@
-<!-- =============================================================== -->
-<!--                         HEADER                                  -->
-<!-- =============================================================== -->
+<!-- Palette "Synthetic Dusk" — matches the portfolio: #9B7BFF · #FF6EC7 · #FFB86B on #07050F -->
 
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:6a11cb,50:2575fc,100:00d4ff&text=Sandeep%20Kumar&fontColor=ffffff&fontSize=55&fontAlignY=35&animation=twinkling&desc=AI%20Engineer%20|%20Machine%20Learning%20|%20Generative%20AI&descAlignY=55&descAlign=50"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:9B7BFF,55:FF6EC7,100:FFB86B&text=Sandeep%20Kumar&fontColor=ffffff&fontSize=58&fontAlignY=36&animation=fadeIn&desc=AI%20Engineer%20%C2%B7%20LLMs%20%C2%B7%20RAG%20%C2%B7%20Multi-Agent%20Systems&descAlignY=58&descSize=18" alt="Sandeep Kumar — AI Engineer"/>
 </p>
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&duration=2500&pause=1000&color=00F7FF&center=true&vCenter=true&width=850&height=60&lines=AI+Engineer+%F0%9F%A4%96;Machine+Learning+Developer+%F0%9F%93%88;Generative+AI+Enthusiast+%E2%9C%A8;Computer+Vision+%F0%9F%91%81%EF%B8%8F;Natural+Language+Processing+%F0%9F%92%AC;Always+Learning+New+Things+%F0%9F%9A%80"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2600&pause=900&color=FF6EC7&center=true&vCenter=true&width=720&height=50&lines=%E2%9C%A6+AI+Engineer+%40+Dhruva+Technology;%E2%9C%A6+Building+LLM+%26+RAG+apps+for+production;%E2%9C%A6+LangChain+%C2%B7+LangGraph+%C2%B7+CrewAI+%C2%B7+FastAPI;%E2%9C%A6+Open+to+AI%2FML+Engineer+%26+SDE+roles" alt="Typing intro"/>
 </p>
 
 <p align="center">
-<a href="https://www.linkedin.com/in/sandeep-kumar-r21831301"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://github.com/Sandeep37-s"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="mailto:sandeep22112002@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<img src="https://img.shields.io/github/followers/Sandeep37-s?label=Followers&style=for-the-badge&color=6a11cb&logo=github"/>
-</p>
-
-<p align="center">
-<img width="480" src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif"/>
+  <a href="https://sandeep37-s.github.io/Sandeep_portfolio/"><img src="https://img.shields.io/badge/Portfolio-9B7BFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/sandeep-kumar-r21831301"><img src="https://img.shields.io/badge/LinkedIn-FF6EC7?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:sandeep22112002@gmail.com"><img src="https://img.shields.io/badge/Email-FFB86B?style=for-the-badge&logo=gmail&logoColor=14061C" alt="Email"/></a>
+  <a href="https://sandeep37-s.github.io/Sandeep_portfolio/assets/Sandeep_Kumar_Resume.pdf"><img src="https://img.shields.io/badge/Resume-1B1430?style=for-the-badge&logo=readthedocs&logoColor=FF6EC7" alt="Resume"/></a>
 </p>
 
 ---
 
-## 🚀 About Me
+## ✦ About me
 
 ```python
 class Sandeep:
+    role       = "AI Engineer @ Dhruva Technology"          # since Jul 2026
+    education  = "B.Tech CSE, Central University of Jammu"  # 2022 – 2026 · CGPA 7.5
+    based_in   = "New Delhi, India"
 
-    def __init__(self):
-        self.role = "AI Engineer"
-        self.education = "B.Tech Computer Science & Engineering"
-        self.university = "Central University of Jammu"
-
-        self.skills = [
-            "Machine Learning", "Deep Learning", "Generative AI",
-            "Computer Vision", "NLP", "Python"
-        ]
-
-        self.learning = [
-            "LLM Engineering", "Agentic AI",
-            "MLOps", "Cloud Deployment"
-        ]
-
-        self.fun_fact = "Captain of B.Tech Kabaddi Team 🏆"
+    builds     = ["LLM & RAG applications", "multi-agent systems",
+                  "ML pipelines", "full-stack AI products"]
+    stack      = ["Python", "LangChain", "LangGraph", "CrewAI", "FastAPI",
+                  "ChromaDB", "PyTorch", "Next.js", "Flutter"]
+    exploring  = ["agent evaluation", "LLM fine-tuning (QLoRA)", "MLOps"]
+    fun_fact   = "Captain of the B.Tech Kabaddi team 🏆"
 
     def motto(self):
-        return "Keep Learning • Keep Building 🚀"
-
-
-me = Sandeep()
-print(me.motto())
+        return "Keep learning. Keep building. Ship it."
 ```
 
----
+## ✦ Experience
 
-## 🛠️ Tech Stack
+| | Role | Where | When |
+|---|---|---|---|
+| 🟣 | **AI Engineer** | Dhruva Technology | Jul 2026 – present |
+| 🩷 | AI Intern — RAG document intelligence, land-records chatbot | National Informatics Centre (NIC) | Jan – Jun 2026 |
+| 🟠 | Machine Learning Intern | Vaishnav Technologies | Jun – Dec 2025 |
+| 🟣 | GenAI Intern | Innomatics Research Labs | Jan – Jul 2025 |
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=python,java,cpp,c,flask,fastapi,django,react,nextjs,html,css,tailwind,javascript,mysql,postgres,mongodb,docker,git,github,linux,vscode,tensorflow,pytorch,opencv&perline=8"/>
-</p>
+## ✦ Featured work
 
-<p align="center">
-<img src="https://img.shields.io/badge/-Machine%20Learning-05122A?style=flat&logo=scikitlearn&logoColor=F7931E"/>
-<img src="https://img.shields.io/badge/-Deep%20Learning-05122A?style=flat&logo=tensorflow&logoColor=FF6F00"/>
-<img src="https://img.shields.io/badge/-Generative%20AI-05122A?style=flat&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/-LangChain-05122A?style=flat&logo=chainlink&logoColor=375BD2"/>
-<img src="https://img.shields.io/badge/-Computer%20Vision-05122A?style=flat&logo=opencv&logoColor=white"/>
-</p>
-
----
-
-## ⚡ Skill Proficiency
-
-<p align="center">
-<img src="skillbars.svg" width="700"/>
-</p>
-
----
-
-## 🌐 Currently Exploring
-
-<p align="center">
-<img src="orbit.svg" width="440"/>
-</p>
-
----
-
-## 🚀 Featured Projects
-
-<table align="center">
+<table>
 <tr>
 <td width="50%" valign="top">
 
-### 🦁 WildGuard AI
-AI-powered Wildlife Crime Reporting System
-<br/><img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/-CV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"/>
+### 🤖 [AI Job-Hunt Agent](https://github.com/Sandeep37-s/bulk-job-application-mail)
+Autonomous agent on an Azure VM that screens openings and drafts tailored emails (50 automated tests), plus a Next.js dispatch app.
+
+`Python` `Azure OpenAI` `SQLite` `Next.js` `TypeScript`
 
 </td>
 <td width="50%" valign="top">
 
-### ❤️ AyuScan
-AI Health Analyzer using Computer Vision
-<br/><img src="https://img.shields.io/badge/-TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/> <img src="https://img.shields.io/badge/-Flask-000000?style=flat-square&logo=flask&logoColor=white"/>
+### 📈 [Financial Deep Research Agent](https://github.com/Sandeep37-s/Financial-Deep-Research-Agent)
+Multi-agent research system with query planning, sector routing, RAG over ChromaDB, web search and financial APIs.
+
+`LangGraph` `CrewAI` `FastAPI` `ChromaDB`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 📄 RAG PDF Reader
-Chat with PDFs using LangChain + LLM
-<br/><img src="https://img.shields.io/badge/-LangChain-1C3C3C?style=flat-square&logo=chainlink&logoColor=white"/> <img src="https://img.shields.io/badge/-LLM-412991?style=flat-square&logo=openai&logoColor=white"/>
+### 📱 [On-Device Object Detection](https://github.com/Sandeep37-s/object-detection-using-cctv-and-phone-camera)
+Android app running real-time YOLO fully offline on the phone camera or CCTV/IP streams.
+
+`Flutter` `Dart` `YOLO` `ONNX Runtime`
 
 </td>
 <td width="50%" valign="top">
 
-### 📈 Financial Research Agent
-Multi-Agent AI Research Platform
-<br/><img src="https://img.shields.io/badge/-Agentic%20AI-2575FC?style=flat-square&logo=robotframework&logoColor=white"/> <img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+### 🦙 [TinyLlama Fine-Tuning](https://github.com/Sandeep37-s/TinyLlama-fine-tuning)
+Instruction-tuned TinyLlama 1.1B with QLoRA (4-bit NF4 + LoRA adapters) on a single T4 GPU.
+
+`Transformers` `PEFT` `TRL` `PyTorch`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📊 [ExcelClone](https://github.com/Sandeep37-s/excel-clone)
+Offline Windows spreadsheet app with formulas, charts and Excel import/export via OpenXML.
+
+`C#` `.NET` `WPF` `ClosedXML`
+
+</td>
+<td width="50%" valign="top">
+
+### 📄 [RAG PDF Reader](https://github.com/Sandeep37-s/RAG-pdf_reader-)
+Chat with your PDFs: Flask RAG system with ChromaDB and SentenceTransformers.
+
+`Flask` `ChromaDB` `RAG` `LLM`
 
 </td>
 </tr>
 </table>
 
----
+<p align="center"><a href="https://sandeep37-s.github.io/Sandeep_portfolio/#projects"><b>See all projects on my portfolio →</b></a></p>
 
-## 🌐 Connect With Me
+## ✦ Tech stack
 
 <p align="center">
-<a href="https://www.linkedin.com/in/sandeep-kumar-r21831301">
-<img src="https://skillicons.dev/icons?i=linkedin" height="48"/>
-</a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://github.com/Sandeep37-s">
-<img src="https://skillicons.dev/icons?i=github" height="48"/>
-</a>
-&nbsp;&nbsp;&nbsp;
-<a href="mailto:sandeep22112002@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail" height="48"/>
-</a>
+  <img src="https://skillicons.dev/icons?i=python,typescript,js,cs,dart,cpp,java&theme=dark" alt="Languages"/><br/>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv,fastapi,flask,nextjs,react,flutter&theme=dark" alt="Frameworks"/><br/>
+  <img src="https://skillicons.dev/icons?i=docker,azure,mysql,sqlite,git,github,linux,vscode&theme=dark" alt="Tools"/>
 </p>
 
----
-
-## 👀 Visitors
-
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=Sandeep37-s&label=Profile+Views&style=for-the-badge&color=blue"/>
+  <img src="https://img.shields.io/badge/LangChain-1B1430?style=flat-square&logo=langchain&logoColor=9B7BFF" alt="LangChain"/>
+  <img src="https://img.shields.io/badge/LangGraph-1B1430?style=flat-square&logo=langgraph&logoColor=FF6EC7" alt="LangGraph"/>
+  <img src="https://img.shields.io/badge/CrewAI-1B1430?style=flat-square&logoColor=FFB86B" alt="CrewAI"/>
+  <img src="https://img.shields.io/badge/ChromaDB-1B1430?style=flat-square" alt="ChromaDB"/>
+  <img src="https://img.shields.io/badge/Hugging%20Face-1B1430?style=flat-square&logo=huggingface&logoColor=FFB86B" alt="Hugging Face"/>
+  <img src="https://img.shields.io/badge/RAG-1B1430?style=flat-square" alt="RAG"/>
+  <img src="https://img.shields.io/badge/MCP-1B1430?style=flat-square" alt="MCP"/>
+  <img src="https://img.shields.io/badge/QLoRA%20%2F%20PEFT-1B1430?style=flat-square" alt="QLoRA"/>
 </p>
 
----
-
-<h2 align="center">⭐ Thanks for visiting my profile! ⭐</h2>
+## ✦ Contributions
 
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:00DBDE,100:FC00FF&section=footer&animation=twinkling"/>
+  <img src="https://raw.githubusercontent.com/Sandeep37-s/Sandeep37-s/output/github-contribution-grid-snake.svg" alt="Contribution snake"/>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Sandeep37-s&label=Profile%20views&style=flat-square&color=9B7BFF" alt="Profile views"/>
+</p>
+
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:FFB86B,45:FF6EC7,100:9B7BFF&section=footer" alt=""/>
 </p>
